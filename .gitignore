@@ -1,0 +1,20 @@
+# Katalon build folders
+.gradle/
+bin/
+build/
+Libs/
+Reports/
+output/
+!output/.gitkeep
+
+# Eclipse / Katalon settings
+.classpath
+.project
+.settings/
+.cache/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
